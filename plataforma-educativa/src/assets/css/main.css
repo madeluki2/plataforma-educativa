@@ -1,0 +1,98 @@
+/* ============================================
+   IMPORTAR COMPONENTES CSS
+   ============================================ */
+@import './components/buttons.css';
+@import './components/cards.css';
+@import './components/forms.css';
+@import './components/tables.css';
+@import './components/modals.css';
+@import './components/badges.css';
+
+/* ============================================
+   VARIABLES GLOBALES
+   ============================================ */
+:root {
+  --color-primario: #1976d2;
+  --color-secundario: #f5f5f5;
+  --color-texto: #333;
+  --color-blanco: #ffffff;
+  --color-exito: #4CAF50;
+  --color-peligro: #f44336;
+  --color-advertencia: #ff9800;
+  --color-info: #17a2b8;
+  --sombra: 0 4px 8px rgba(0, 0, 0, 0.1);
+  --sombra-hover: 0 6px 12px rgba(0, 0, 0, 0.15);
+  --border-radius: 8px;
+  --transition: all 0.3s ease;
+}
+
+/* ============================================
+   RESET Y BASE
+   ============================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--color-secundario);
+  color: var(--color-texto);
+  line-height: 1.6;
+}
+
+/* ============================================
+   LAYOUT PRINCIPAL
+   ============================================ */
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  padding: 30px;
+  margin-left: 250px;
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+    padding: 15px;
+  }
+}
+
+/* ============================================
+   TIPOGRAFÍA
+   ============================================ */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--color-primario);
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+h3 {
+  font-size: 1.4em;
+  margin-bottom: 20px;
+}
+
+h4 {
+  font-size: 1.1em;
+  margin-bottom: 15px;
+}
+
+/* ============================================
+   UTILIDADES
+   ============================================ */
+.oculto {
+  display: none !important;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }

@@ -1,0 +1,186 @@
+/* ============================================
+   TABLAS
+   ============================================ */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--sombra);
+}
+
+.tabla-tareas,
+.tabla-botones,
+.tabla-info {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-tareas th,
+.tabla-tareas td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.tabla-tareas th {
+  background: #f8f9fa;
+  font-weight: bold;
+  color: var(--color-texto);
+  border-bottom: 2px solid #dee2e6;
+  text-transform: uppercase;
+  font-size: 0.85em;
+  letter-spacing: 0.5px;
+}
+
+.tabla-tareas tr {
+  transition: var(--transition);
+}
+
+.tabla-tareas tbody tr:hover {
+  background-color: #f8f9fa;
+}
+
+.tabla-tareas td strong {
+  color: var(--color-primario);
+}
+
+/* Tabla de botones (del profesor) */
+.tabla-botones td {
+  padding: 5px;
+  text-align: center;
+}
+
+.btn-tabla {
+  width: 100%;
+  padding: 8px 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: var(--transition);
+  font-size: 0.85em;
+  white-space: nowrap;
+}
+
+.btn-ver {
+  background: #3498db;
+  color: white;
+}
+
+.btn-ver:hover {
+  background: #2980b9;
+}
+
+/* Tabla de información */
+.tabla-info td {
+  padding: 8px 5px;
+  border: none;
+}
+
+.curso-info {
+  font-weight: bold;
+  color: var(--color-primario);
+  font-size: 0.85em;
+  text-align: left;
+}
+
+.estado-info {
+  background: var(--color-exito);
+  color: white;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-align: center;
+  width: 80px;
+}
+
+/* Acciones rápidas en tablas */
+.acciones-rapidas {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Tabla acciones */
+.tabla-acciones {
+  margin: 15px 0;
+}
+
+/* Detalle de calificaciones */
+.calificaciones-detalle {
+  display: none;
+  padding: 15px;
+  background: #f0f8ff;
+  border-radius: 6px;
+  margin-top: 10px;
+}
+
+.curso-item {
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.curso-item:hover {
+  background: #f8f9fa;
+}
+
+/* Responsive para tablas */
+@media (max-width: 768px) {
+  .tabla-tareas {
+    font-size: 0.85em;
+    display: block;
+    overflow-x: auto;
+  }
+
+  .tabla-tareas thead {
+    display: none;
+  }
+
+  .tabla-tareas tbody,
+  .tabla-tareas tr,
+  .tabla-tareas td {
+    display: block;
+    width: 100%;
+  }
+
+  .tabla-tareas tr {
+    margin-bottom: 15px;
+    border: 1px solid #ddd;
+    border-radius: var(--border-radius);
+    padding: 10px;
+  }
+
+  .tabla-tareas td {
+    text-align: right;
+    padding: 8px;
+    position: relative;
+    border-bottom: 1px solid #eee;
+  }
+
+  .tabla-tareas td:last-child {
+    border-bottom: none;
+  }
+
+  .tabla-tareas td::before {
+    content: attr(data-label);
+    position: absolute;
+    left: 10px;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.75em;
+    color: var(--color-primario);
+  }
+
+  .acciones-rapidas {
+    flex-direction: column;
+  }
+
+  .acciones-rapidas button {
+    width: 100%;
+  }
+}

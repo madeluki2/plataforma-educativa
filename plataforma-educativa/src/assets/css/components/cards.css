@@ -1,0 +1,315 @@
+/* ============================================
+   TARJETAS (CARDS)
+   ============================================ */
+
+.card {
+  background-color: var(--color-blanco);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra);
+  margin-bottom: 20px;
+  transition: var(--transition);
+}
+
+.card:hover {
+  box-shadow: var(--sombra-hover);
+}
+
+.card h4 {
+  margin-top: 0;
+  color: var(--color-primario);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.card ul {
+  padding-left: 20px;
+}
+
+.card ul li {
+  margin-bottom: 8px;
+}
+
+/* Tarjeta de tarea */
+.tarea-card {
+  margin-bottom: 20px;
+  transition: var(--transition);
+  border-left: 4px solid var(--color-primario);
+}
+
+.tarea-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+.tarea-card h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.fecha-limite {
+  color: var(--color-peligro);
+  font-weight: bold;
+  margin: 8px 0;
+}
+
+.descripcion-tarea {
+  color: #555;
+  line-height: 1.5;
+  margin: 12px 0;
+}
+
+/* Tarjetas de curso */
+.grid-cursos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.curso-card {
+  background-color: var(--color-blanco);
+  padding: 20px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--sombra);
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  transition: var(--transition);
+}
+
+.curso-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-hover);
+}
+
+.curso-logo {
+  width: 50px;
+  height: 50px;
+  border-radius: 8px;
+  background-color: #eee;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  font-weight: bold;
+  color: var(--color-primario);
+}
+
+.curso-info {
+  flex: 1;
+}
+
+.curso-info h4 {
+  margin: 0 0 8px 0;
+  font-size: 1.1em;
+  color: #333;
+}
+
+.progreso {
+  background-color: #e0e0e0;
+  border-radius: 6px;
+  height: 8px;
+  margin: 8px 0;
+  overflow: hidden;
+}
+
+.progreso-barra {
+  height: 100%;
+  background-color: var(--color-exito);
+  transition: width 0.3s ease;
+}
+
+.curso-detalles {
+  font-size: 0.9em;
+  color: #666;
+}
+
+/* Curso recomendado */
+.curso-recomendado {
+  border: 2px solid #e3f2fd;
+  background: #f8fdff;
+}
+
+.curso-extra-info {
+  margin: 10px 0;
+  padding: 10px;
+  background: #f0f8ff;
+  border-radius: 6px;
+}
+
+.curso-extra-info p {
+  margin: 5px 0;
+  font-size: 0.9em;
+  color: #555;
+}
+
+/* Tarjetas de estadísticas */
+.estadisticas-tareas,
+.estadisticas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.estadistica-card, .stat-card {
+  background: linear-gradient(135deg, var(--color-primario), #42a5f5);
+  color: var(--color-blanco);
+  padding: 25px;
+  border-radius: var(--border-radius);
+  text-align: center;
+  box-shadow: var(--sombra);
+  transition: var(--transition);
+}
+
+.estadistica-card:hover, .stat-card:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--sombra-hover);
+}
+
+.estadistica-card h4, .stat-label {
+  margin: 0 0 10px 0;
+  font-size: 0.9em;
+  opacity: 0.9;
+  color: white;
+}
+
+.estadistica-card .numero, .stat-numero {
+  font-size: 2.5em;
+  font-weight: bold;
+}
+
+/* Tarjeta de perfil */
+#perfil-card {
+  max-width: 600px;
+}
+
+/* Subcard */
+.subcard {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: var(--border-radius);
+  margin-top: 15px;
+  box-shadow: var(--sombra);
+}
+
+.subcard h4 {
+  margin-top: 0;
+  color: var(--color-primario);
+}
+
+/* Tarjeta de tarea del profesor */
+.tarea-item-profesor {
+  background: linear-gradient(145deg, #ffffff, #f8f9fa);
+  border: none;
+  border-radius: 15px;
+  padding: 25px;
+  margin-bottom: 20px;
+  transition: var(--transition);
+  box-shadow: var(--sombra);
+  border-left: 5px solid var(--color-primario);
+}
+
+.tarea-item-profesor:hover {
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  transform: translateY(-3px);
+}
+
+.tarea-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.tarea-header h5 {
+  margin: 0;
+  color: var(--color-primario);
+  font-size: 1.3em;
+  font-weight: 700;
+  flex: 1;
+}
+
+.tarea-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+  background: rgba(52, 152, 219, 0.05);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid rgba(52, 152, 219, 0.1);
+}
+
+.tarea-info div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.tarea-info strong {
+  color: var(--color-primario);
+  font-size: 0.9em;
+  font-weight: 600;
+}
+
+.tarea-descripcion {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  padding: 20px;
+  background: white;
+  border-radius: 10px;
+  border-left: 4px solid var(--color-primario);
+  font-size: 0.95em;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Mensajes sin contenido */
+.mensaje-sin-tareas,
+.mensaje-sin-entregas {
+  text-align: center;
+  padding: 60px 40px;
+  color: #666;
+  background: linear-gradient(145deg, #f8f9fa, #e9ecef);
+  border-radius: 15px;
+  border: 2px dashed #dee2e6;
+}
+
+.mensaje-sin-tareas h4,
+.mensaje-sin-entregas h4 {
+  color: var(--color-exito);
+  margin-bottom: 10px;
+}
+
+.mensaje-sin-tareas p,
+.mensaje-sin-entregas p {
+  margin-bottom: 15px;
+  font-size: 1.1em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .grid-cursos {
+    grid-template-columns: 1fr;
+  }
+  
+  .estadisticas-tareas,
+  .estadisticas-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  
+  .tarea-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .tarea-info {
+    grid-template-columns: 1fr;
+  }
+}

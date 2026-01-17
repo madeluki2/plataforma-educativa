@@ -1,0 +1,258 @@
+/* ============================================
+   BOTONES
+   ============================================ */
+
+/* Botón base */
+button, .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: var(--border-radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: var(--transition);
+  font-size: 0.95em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+button:disabled, .btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Botón primario */
+.btn-primario, .boton-primario {
+  background-color: var(--color-primario);
+  color: var(--color-blanco);
+}
+
+.btn-primario:hover:not(:disabled) {
+  background-color: #1565c0;
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-hover);
+}
+
+/* Botón crear/guardar */
+.btn-crear, .btn-guardar {
+  background: linear-gradient(135deg, #4CAF50, #45a049);
+  color: white;
+  padding: 12px 24px;
+}
+
+.btn-crear:hover, .btn-guardar:hover {
+  background: linear-gradient(135deg, #45a049, #3d8b40);
+  transform: translateY(-2px);
+}
+
+/* Botón editar */
+.btn-editar {
+  background: linear-gradient(135deg, #ff9800, #f57c00);
+  color: white;
+  padding: 8px 16px;
+}
+
+.btn-editar:hover {
+  background: linear-gradient(135deg, #f57c00, #e65100);
+}
+
+/* Botón eliminar */
+.btn-eliminar {
+  background: linear-gradient(135deg, #f44336, #d32f2f);
+  color: white;
+  padding: 8px 16px;
+}
+
+.btn-eliminar:hover {
+  background: linear-gradient(135deg, #d32f2f, #c62828);
+}
+
+/* Botón cancelar */
+.btn-cancelar, .boton-secundario {
+  background-color: #6c757d;
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-cancelar:hover {
+  background-color: #5a6268;
+}
+
+/* Botón realizar tarea */
+.btn-realizar {
+  background-color: var(--color-exito);
+  color: white;
+  flex: 1;
+  min-width: 140px;
+}
+
+.btn-realizar:hover {
+  background-color: #45a049;
+  transform: translateY(-2px);
+}
+
+/* Botón rechazar */
+.btn-rechazar {
+  background-color: var(--color-secundario);
+  color: #666;
+  border: 2px solid #ddd;
+  flex: 1;
+  min-width: 140px;
+}
+
+.btn-rechazar:hover {
+  background-color: #e0e0e0;
+  color: var(--color-peligro);
+}
+
+/* Botón entregar */
+.btn-entregar {
+  background-color: var(--color-exito);
+  color: white;
+  padding: 12px 24px;
+}
+
+/* Botón ver entregas */
+.btn-ver-entregas {
+  background: linear-gradient(135deg, #17a2b8, #138496);
+  color: white;
+  padding: 10px 20px;
+}
+
+.btn-ver-entregas:hover {
+  background: linear-gradient(135deg, #138496, #0f6674);
+}
+
+/* Botón crear tarea */
+.btn-crear-tarea {
+  background: linear-gradient(135deg, var(--color-primario), #1565c0);
+  color: white;
+  padding: 14px 28px;
+  font-size: 1em;
+  box-shadow: var(--sombra);
+}
+
+.btn-crear-tarea:hover {
+  background: linear-gradient(135deg, #1565c0, #0d47a1);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-hover);
+}
+
+/* Botones de acción rápida */
+.btn-accion {
+  padding: 6px 12px;
+  font-size: 0.85em;
+  border-radius: 4px;
+}
+
+.btn-revisar {
+  background-color: var(--color-info);
+  color: white;
+}
+
+.btn-descargar {
+  background-color: var(--color-exito);
+  color: white;
+}
+
+/* Botón inscribirse */
+.inscribirse-btn {
+  background-color: var(--color-primario);
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 6px;
+  display: inline-block;
+  transition: var(--transition);
+}
+
+.inscribirse-btn:hover {
+  background-color: #1565c0;
+  transform: translateY(-2px);
+}
+
+/* Botón entregada (disabled) */
+.btn-entregada {
+  background-color: var(--color-exito);
+  color: white;
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Botones de sesión */
+.btn-cerrar-sesion, .btn-cambiar-cuenta {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 8px 12px;
+  font-size: 0.85em;
+}
+
+.btn-cerrar-sesion:hover {
+  background: rgba(244, 67, 54, 0.8);
+  border-color: #f44336;
+}
+
+.btn-cambiar-cuenta:hover {
+  background: rgba(255, 152, 0, 0.8);
+  border-color: #ff9800;
+}
+
+/* Botones de exportación */
+.btn-export-xml {
+  background: linear-gradient(135deg, #e74c3c, #c0392b);
+  color: white;
+  padding: 12px 20px;
+  width: 100%;
+}
+
+.btn-export-json {
+  background: linear-gradient(135deg, #3498db, #2980b9);
+  color: white;
+  padding: 12px 20px;
+  width: 100%;
+}
+
+.btn-import {
+  background: linear-gradient(135deg, #27ae60, #229954);
+  color: white;
+  padding: 12px 20px;
+}
+
+/* Acciones de formulario */
+.acciones-formulario {
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+  margin-top: 25px;
+  flex-wrap: wrap;
+}
+
+.acciones-tarea {
+  display: flex;
+  gap: 12px;
+  margin-top: 15px;
+  flex-wrap: wrap;
+}
+
+.acciones-entrega {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .acciones-formulario,
+  .acciones-tarea,
+  .acciones-entrega {
+    flex-direction: column;
+  }
+  
+  .acciones-formulario button,
+  .acciones-tarea button,
+  .acciones-entrega button {
+    width: 100%;
+  }
+}

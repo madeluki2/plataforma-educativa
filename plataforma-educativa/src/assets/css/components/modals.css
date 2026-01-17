@@ -1,0 +1,190 @@
+/* ============================================
+   MODALES
+   ============================================ */
+
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  backdrop-filter: blur(3px);
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-contenido {
+  background: var(--color-blanco);
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  position: relative;
+  max-height: 90vh;
+  overflow-y: auto;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modal-grande {
+  max-width: 700px;
+}
+
+.modal-contenido h3 {
+  margin-top: 0;
+  color: var(--color-primario);
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+/* Botón cerrar modal */
+.cerrar {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  font-size: 1.8rem;
+  cursor: pointer;
+  color: #666;
+  background: none;
+  border: none;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: var(--transition);
+}
+
+.cerrar:hover {
+  color: var(--color-peligro);
+  background: #fee;
+  transform: rotate(90deg);
+}
+
+/* Modal de confirmación de inscripción */
+.confirmacion-inscripcion {
+  padding: 10px;
+  text-align: center;
+}
+
+.icono-confirmacion {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.confirmacion-inscripcion h3 {
+  color: var(--color-exito);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+  border-bottom: none;
+}
+
+.curso-nombre {
+  font-size: 1.2rem;
+  color: var(--color-primario);
+  margin: 1rem 0;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+}
+
+.detalles-curso {
+  text-align: left;
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: var(--border-radius);
+  margin: 1rem 0;
+}
+
+.detalles-curso p {
+  margin: 8px 0;
+  color: #555;
+}
+
+/* Contenido del modal */
+.formulario-edicion {
+  background: white;
+  padding: 20px;
+  border-radius: var(--border-radius);
+  border: 2px solid #f0f0f0;
+}
+
+/* Scrollbar personalizado para modales */
+.modal-contenido::-webkit-scrollbar {
+  width: 8px;
+}
+
+.modal-contenido::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+.modal-contenido::-webkit-scrollbar-thumb {
+  background: var(--color-primario);
+  border-radius: 10px;
+}
+
+.modal-contenido::-webkit-scrollbar-thumb:hover {
+  background: #1565c0;
+}
+
+/* Click fuera del modal para cerrar */
+.modal::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+/* Prevenir scroll del body cuando modal está abierto */
+body.modal-open {
+  overflow: hidden;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .modal-contenido {
+    width: 95%;
+    padding: 20px;
+    max-height: 95vh;
+  }
+
+  .modal-grande {
+    max-width: 95%;
+  }
+
+  .cerrar {
+    top: 10px;
+    right: 10px;
+  }
+}
